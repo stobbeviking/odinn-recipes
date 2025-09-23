@@ -1,1 +1,1 @@
-# odinn-recipes
+In this project i need to use all the skills taht i have learnd eand put them to the test
