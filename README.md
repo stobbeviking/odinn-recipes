@@ -1,1 +1,1 @@
-In this project i need to use all the skills taht i have learnd eand put them to the test
+In this project i need to use all the skills that i have learnd and put them to the test and use these skills to build a small web page for recipes of my choice and have links for all 3 form each page back to the home page and on the hopme page have 
